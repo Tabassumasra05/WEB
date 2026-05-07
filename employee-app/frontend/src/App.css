@@ -1,0 +1,86 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #eef2f7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+div {
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  color: #2c3e50;
+  margin-top: 20px;
+}
+
+/* Section */
+h2 {
+  color: #34495e;
+  margin-top: 20px;
+}
+
+/* Input fields */
+input {
+  padding: 10px;
+  margin: 6px;
+  width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52,152,219,0.5);
+}
+
+/* Buttons */
+button {
+  padding: 10px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* Special buttons */
+button:nth-child(2) {
+  background: #27ae60;
+}
+
+button:nth-child(2):hover {
+  background: #1e8449;
+}
+
+/* Employee cards */
+p {
+  background: white;
+  padding: 12px;
+  margin: 10px auto;
+  width: 60%;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  font-size: 15px;
+}
+
+/* Search box */
+input[placeholder="Search"] {
+  width: 260px;
+}
+
+/* Small spacing */
+button + button {
+  margin-left: 8px;
+}
